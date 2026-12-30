@@ -1,3 +1,7 @@
 # Kuilinga Office Releases
 
-Official binary releases for Kuilinga Office (KWord, KExcel, KPowerPoint).
+Welcome to the official repository for Kuilinga Office binary releases. This release includes:
+
+- KWord
+- KExcel
+- KPowerPoint
